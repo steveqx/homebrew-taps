@@ -1,11 +1,11 @@
 class MeowRs < Formula
   desc "High-performance Rust implementation of the mihomo proxy kernel"
   homepage "https://github.com/meow-rs/meow-rs"
-  version "0.33.0"
+  version "0.33.1"
   license "MIT"
 
   url "https://github.com/meow-rs/meow-rs/releases/download/v#{version}/meow-v#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "2bf65499423b1709e429d6bd438a01d7ada15ca370a110c262b684a779e65afe"
+  sha256 "3dd7a68fe414cc7de5ff5847359605f3c71a2a56e37e0d894852df62b77d80c8"
 
   depends_on :macos
 
