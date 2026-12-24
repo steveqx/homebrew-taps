@@ -2,7 +2,7 @@ name: Bump formulae
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "18 18 * * *"
   workflow_dispatch:
 
 permissions:
