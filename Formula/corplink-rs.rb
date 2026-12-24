@@ -1,12 +1,12 @@
 class CorplinkRs < Formula
   desc "使用 rust 实现的飞连客户端"
   homepage "https://github.com/PinkD/corplink-rs"
-  version "5.6"
+  version "5.7"
   license "GPL-2.0"
 
   # 只保留 macOS ARM 架构
   url "https://github.com/PinkD/corplink-rs/releases/download/#{version}/corplink-rs-#{version}-macos-arm64.tar.gz"
-  sha256 "7ad1991480729231744c82cc8b8d50098ecb80287b0de85244e3185ab40b0947"
+  sha256 "43a12b2b0d6b780ab3fce88e1a8609208825b58d83bcdb03a530b8c27b3139a8"
 
   def install
     bin.install "corplink-rs"
